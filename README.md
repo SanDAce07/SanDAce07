@@ -1,112 +1,33 @@
-# Hello, I'm Sandesh Lama Tamang
+# Sandesh Lama Tamang
 
-<a href="https://www.linkedin.com/in/sandesh-lama-tamang-521410262?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BGnEmxI%2F%2BROum4PCLyPuaYQ%3D%3D">
-  <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+I work at the intersection of accounting and information systems. My projects follow financial records from individual invoices to financial statements and audit evidence.
 
-## About Me
-I am a CPA-track Accounting and Computer Information Systems double major at the University of Louisiana Monroe, expected to graduate in December 2026. My background combines accounting, audit, and financial recordkeeping with technology, data analysis, and information systems.
+[Browse all accounting projects](https://github.com/SanDAce07/accounting-projects-portfolio) · [Portfolio website source](https://github.com/SanDAce07/sandesh-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandesh-lama-tamang-521410262)
 
-My current focus is building experience in:
-- accounting and audit support
-- accounts receivable and reconciliation workflows
-- internal controls and workpaper documentation
-- Excel, QuickBooks, and SQL-based financial analysis
-- accounting information systems and IT control awareness
+## Dashboards and analytics
 
-## Professional Objective
-I am seeking opportunities where I can contribute as an accounting, audit, or finance-focused student while continuing to grow my skills in financial reporting, audit analytics, reconciliations, AR processes, and accounting systems.
+| Project | What to explore |
+| --- | --- |
+| [Receivables aging](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/accounts-receivable/ar-aging-dashboard) | Select an aging bucket in Tableau and trace overdue balances to invoices. |
+| [Louisiana government audits](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/audit-projects/louisiana-audit-findings) | Compare repeat findings across five years of public audits in Tableau. |
+| [SQL financial analysis](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/sql-financial-analysis) | Check journal entries and reconcile receivables to the ledger in PostgreSQL. |
+
+## Accounting and financial reporting
+
+- [Integrated financial statements](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/financial-reporting/integrated-statements) · Follow trial balance accounts through linked statements in Excel.
+- [Trex financial analysis](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/financial-reporting/trex) · Examine margin pressure, cash flow and investment in production capacity.
+- [Bank reconciliation](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/accounts-receivable/bank-reconciliation-analyzer) and [cash application](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/accounts-receivable/cash-application-tracker) · Investigate unmatched items and document adjustments.
+- [Streets of Nepal](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/Street%20Of%20Nepal) · Analyze materials and labor variances for a fictional restaurant.
+
+## Audit and information systems
+
+- [Receivables confirmations](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/audit-projects/ar-confirmation-simulation) · Inspect a simulated audit sample and alternative procedures.
+- [GRC and IT audit toolkit](https://github.com/SanDAce07/grc-audit-toolkit) · Explore two simulated IT controls audits and Python testing tools.
+- [Accounts payable simulation](https://github.com/SanDAce07/ap-erp-simulation) · Follow invoices through an ERP prototype using fictional data.
 
 ## Education
-**University of Louisiana Monroe**  
-Double B.B.A.: Accounting & Computer Information Systems  
-Expected Graduation: **December 2026**  
-CPA-Track: **150 credit hours upon graduation**
 
-### Relevant Coursework
-- Auditing
-- Accounting Information Systems
-- Intermediate Financial Accounting I & II
-- Income Tax
-- Business Finance
-- Business Law for Accountants
-- Database Application Development
-- Information Security Assurance
-- Technology for Accountants
-- Cost Accounting
-- Government & Not-for-Profit Accounting
-- International & Advanced Accounting Topics
+**University of Louisiana Monroe** · December 16, 2026 · 150 credit hours completed
 
-## Core Skills
-| Skill | How I Use It |
-|-------|---------------|
-| Account Reconciliation | Reconciled subsidiary ledgers, account balances, and supporting records in coursework and business operations |
-| Accounts Receivable | Worked with invoicing, cash receipts, aging analysis, and outstanding balance follow-up |
-| Audit Support | Prepared workpapers, evaluated internal controls, and performed vouching, tracing, and analytical procedures |
-| Financial Recordkeeping | Managed journal-entry-based accounting cycles, organized source documentation, and maintained audit-ready records |
-| Excel Analytics | Built trackers using nested formulas, pivot tables, and reporting summaries |
-| QuickBooks | Practiced AR and accounting workflow simulations in QuickBooks Online and QuickBooks Desktop |
-| SQL & Database Skills | Queried structured data and performed data extraction and variance analysis |
-| Internal Controls | Documented and evaluated controls across accounting and operational processes |
-
-## Featured Projects
-
-### [Professional Portfolio Website](https://github.com/SanDAce07/sandesh-portfolio)
-A React and TypeScript portfolio that presents selected accounting, audit, data, and information-systems projects through recruiter-focused case studies.
-
-### [Accounting & Audit Projects Portfolio](https://github.com/SanDAce07/accounting-projects-portfolio)
-A collection of practical accounting work covering AR aging, cash application, bank reconciliation, audit confirmations, SQL financial analysis, variance review, and reusable workpaper templates.
-
-### [GRC & IT Audit Toolkit](https://github.com/SanDAce07/grc-audit-toolkit)
-Python-based audit utilities for access reviews, change-log sampling, risk scoring, and receivables aging, supported by automated tests and sample workpapers.
-
-### [Inter-VLAN School Network Simulation](https://github.com/SanDAce07/INTER-VLAN-CONFIGURATION)
-A Cisco networking project demonstrating VLAN segmentation, 802.1Q trunking, IPv4 subnetting, and router-on-a-stick inter-VLAN routing.
-
-These projects combine my primary accounting and audit direction with the systems and technical foundation from my CIS studies.
-## Experience Snapshot
-### General Manager - Photo Studio
-**Kathmandu, Nepal | 2020-2022**
-- Managed invoicing, cash receipts, vendor payments, and payroll-related financial activity across multiple revenue streams
-- Performed reconciliations, maintained organized records, and supported accurate day-to-day bookkeeping
-- Established documentation and control procedures that improved operational efficiency and financial organization
-- Supervised staff and coordinated customer communication while maintaining reliable business operations
-
-## Tools & Technologies
-### Accounting & Reporting
-<div>
-  <img src="https://img.shields.io/badge/-QuickBooks-2CA01C?&style=for-the-badge&logo=intuit&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Microsoft_Excel-217346?&style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Microsoft_Office-D83B01?&style=for-the-badge&logo=microsoft-office&logoColor=white" />
-</div>
-
-### Data & Systems
-<div>
-  <img src="https://img.shields.io/badge/-SQL-336791?&style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Database_Management-0F766E?&style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Accounting_Information_Systems-1F2937?&style=for-the-badge&logo=bookstack&logoColor=white" />
-</div>
-
-### Audit & Controls
-<div>
-  <img src="https://img.shields.io/badge/-GAAS-7C3AED?&style=for-the-badge&logo=readthedocs&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Internal_Controls-DC2626?&style=for-the-badge&logo=shield&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Workpapers-2563EB?&style=for-the-badge&logo=googledocs&logoColor=white" />
-</div>
-
-## Strengths
-- Attention to detail
-- Integrity with confidential data
-- Written and verbal communication
-- Analytical thinking
-- Team collaboration
-- Adaptability and willingness to learn
-- Process improvement mindset
-
-## Current Focus
-I am continuing to build projects that connect accounting, audit, systems, and analytics, especially in areas such as:
-- AR aging and reconciliation workflows
-- audit documentation and testing support
-- accounting systems process improvement
-- financial data analysis using Excel and SQL
-- GRC and IT audit tooling
+- [Bachelor of Business Administration in Accounting](https://www.parchment.com/lp/award/9aa72880-0fed-4b39-854c-dde0b4ba57d1) · Parchment diploma
+- [Bachelor of Business Administration in Computer Information Systems](https://www.parchment.com/lp/award/f058ea10-de3c-4075-abc9-4a283c4d1402) · Parchment diploma

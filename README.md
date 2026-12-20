@@ -2,7 +2,7 @@
 
 I work at the intersection of accounting and information systems. My projects follow financial records from individual invoices to financial statements and audit evidence.
 
-[Browse all accounting projects](https://github.com/SanDAce07/accounting-projects-portfolio) · [Portfolio website source](https://github.com/SanDAce07/sandesh-portfolio) · [LinkedIn](https://www.linkedin.com/in/sandesh-lama-tamang-521410262)
+[Browse all accounting projects](https://github.com/SanDAce07/accounting-projects-portfolio) · [Portfolio website](https://sandesh-portfolio-api-server.vercel.app/) · [About me](https://sandesh-portfolio-api-server.vercel.app/about) · [LinkedIn](https://www.linkedin.com/in/sandesh-lama-tamang-521410262)
 
 ## Dashboards and analytics
 
@@ -23,6 +23,7 @@ I work at the intersection of accounting and information systems. My projects fo
 
 - [Receivables confirmations](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/audit-projects/ar-confirmation-simulation) · Inspect a simulated audit sample and alternative procedures.
 - [GRC and IT audit toolkit](https://github.com/SanDAce07/grc-audit-toolkit) · Explore two simulated IT controls audits and Python testing tools.
+- [Python bank processing](https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/accounting-systems/bank-processing) · Match transactions to accounts and flag exceptions.
 - [Accounts payable simulation](https://github.com/SanDAce07/ap-erp-simulation) · Follow invoices through an ERP prototype using fictional data.
 
 ## Education
